@@ -5,7 +5,32 @@ $base-font-family: 'Roboto', sans-serif;
 $body-font-family: 'Roboto', sans-serif;
 $code-font-family: "Source Code Pro", monospace;
 
-$brand-color: black;
+/*
+// Header and links blue
+$brand-color: #007acc;          // Header text & main links
+$brand-color-hover: #005fa3;    // Hover state for header & links
+// Neutral colors for background and body text
+$background-color: #ffffff;     // White background
+$text-color: #333333;           // Dark gray for body text
+$border-color: #dddddd;         // Light gray for borders
+// Optional subtle accent if needed somewhere else
+$accent-color: #f0f4f8;         // Very light blue-gray for backgrounds or highlights
+*/
+
+$brand-color: #005BB5;         // Richer warm blue for header & links
+$brand-color-hover: darken($brand-color, 15%);
+
+$background-color: #F4F7FA;    // Very light cool gray/blue-white background
+$text-color: #333333;          // Dark gray for body text
+$border-color: #B0C4DE;        // Light Steel Blue border
+
+$link-color: $brand-color;
+$link-hover-color: $brand-color-hover;
+
+$accent-color: #B0C4DE;        // Subtle warm accent for hover effects
+
+$header-background: #ffffff;  // or whichever you pick
+
 
 $container-width: 1100px;
 $tablet-width: 600px;

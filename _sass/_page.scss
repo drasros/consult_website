@@ -6,11 +6,11 @@
 }
 
 a {
-  color: #007acc; /* your desired link color */
+  color: $brand-color;
   text-decoration: none;
 
   &:hover {
-    color: #005fa3; /* darker on hover */
+    color: $brand-color-hover;
     text-decoration: underline;
   }
 }

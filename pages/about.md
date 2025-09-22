@@ -7,7 +7,7 @@ permalink: /about
 I'm an AI scientist with 8+ years of experience in applied machine learning, mostly in research roles. 
 I now work as a consultant, helping teams design and prototype early-stage AI systems — with a focus on upstream thinking: defining the right ideas, testing feasibility, and building with technical clarity.
 
-This upstream mindset also drives my [independent research]() into micro-scale environmental accounting — a systems-level challenge that sharpens my ability to clarify ambiguity and design from first principles.
+This upstream mindset also drives my [independent research](https://micro-ioa.org) into micro-scale environmental accounting — a systems-level challenge that sharpens my ability to clarify ambiguity and design from first principles.
 
 <p align="center">
   <span style="display: inline-block; width: 180px; height: 180px; overflow: hidden; border-radius: 8px;">

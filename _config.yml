@@ -9,6 +9,9 @@ highlighter:         rouge
 permalink:           /:title
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
+url: "https://arnaud-ai.com"
+baseurl: ""
+
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 title:		           "Arnaud-AI"
 description:	       "Early-stage AI Design for Product Teams"

@@ -4,64 +4,61 @@ title: Services and Offerings
 permalink: /services
 ---
 
-# 🌟 What I Offer
+# What I Offer
 
-I help product and technical teams tackle the early, high-leverage phases of AI development.
+I partner with product and technical teams to navigate the early, high-impact stages of AI development—where direction matters most.
 
-### 🔍 Where I Add the Most Value
-- 🧠	**Pioneering Work**:	Solving tough AI problems beyond off-the-shelf solutions.
-- 🧬	**Cross-Disciplinary Innovation**: 	Mixing ideas from LLMs, RL, biosignals, and more.
-- ⚙️	**Feasibility & Prototyping**: 	Validating ideas, designing systems, and building key prototypes fast.
-- 🧑‍🏫	**Technical Coaching & Upskilling**: 	Helping teams with design, architecture, and problem-solving.
+### Where I Add the Most Value
+- 🧠	**Solving Hard Problems**: Tackling complex AI challenges that go beyond standard tools.
+- 🧬	**Cross-Disciplinary Innovation**: Combining ideas from language models, reinforcement learning, biosignals, and more.
+- ⚙️	**Feasibility & Prototyping**: Quickly validating concepts, designing systems, and building key prototypes.
+- 🧑‍🏫	**Technical Coaching & Upskilling**: Helping teams sharpen their design, architecture, and problem-solving skills.
 
 
-### ❌ What I Don’t Do
+### What I Don’t Do
 
-- ❌ Long-term implementation or maintenance
-- ❌ Commodity AI dev work
-- ❌ Full-time dev or MLOps roles
+- ❌ Long-term implementation or ongoing maintenance
+- ❌ Commodity AI development work
+- ❌ Full-time engineering or MLOps roles
 
-# 🧭 Fields of Competency
+# Areas of expertise
 
 ### 📘 1. LLM Strategy & Architecture
 
 {% capture llm %}
-- Build smarter AI features — without hype or waste.
-- Clarify use cases and feasibility
-- Choose custom vs. API models
-- Design architecture: prompting, retrieval, orchestration
-- Define success metrics and evaluation
-- Prototype core components or guide your team
+- Clarifying use cases and assessing feasibility
+- Choosing between custom or API models
+- Designing architectures: prompting, retrieval, orchestration
+- Defining success metrics and evaluation methods
+- Prototyping key components or guiding your team through the process
 {% endcapture %}
 
-{% include collapsible.html title="Typical Deliverables & Focus Areas" content=llm %}
+{% include collapsible.html title="Designing practical, well-scoped AI features " content=llm %}
 
 
 ### 🔍 2. Search & Recommendation Systems
 
 {% capture search %}
-- Turn search and personalization into product leverage.
 - Semantic search and hybrid ranking
-- Personalization and content recommendation
+- Personalized recommendations
 - User modeling, scoring, relevance metrics
-- Prototype ranking models or pipelines
-- Audit and redesign underperforming systems
+- Prototyping ranking models and pipelines
+- Auditing and improving existing systems
 {% endcapture %}
 
-{% include collapsible.html title="Improving Search & Personalization" content=search %}
+{% include collapsible.html title="Building smarter search and personalized recommendations that drive real results" content=search %}
 
 
 ### 🌐 3. Cross-Domain AI Innovation
 
 {% capture cross %}
-- Explore unconventional or ambitious AI ideas.
-- RL for optimization and decision-making
-- Deep learning on biosignals
+- Reinforcement learning for optimization and decision-making
+- Deep learning on biosignals and complex data
 - Custom metrics and system evaluation
-- Fusion of techniques across domains
+- Fusion of AI methods across domains
 {% endcapture %}
 
-{% include collapsible.html title="Examples" content=cross %}
+{% include collapsible.html title="Exploring bold AI ideas by combining techniques from different fields" content=cross %}
 
 
 # Example Engagements
@@ -69,35 +66,35 @@ I help product and technical teams tackle the early, high-leverage phases of AI 
 {% capture sprint %}
 **Phases:**
 
-- 🧭 **Discovery & Ideation** – Workshops to identify high-impact opportunities
-- 🏗️ **Design & Feasibility** – Architecture, model selection, metrics
-- 🛠️ **Prototyping** – Build critical components and guide dev team
+- **Discovery & Ideation** – Spot high-impact opportunities
+- **Design & Feasibility** – Choose architecture, models, and metrics
+- **Prototyping** – Build key components and support your team
 {% endcapture %}
 
 {% capture audit %}
 **Phases:**
 
-- 🧪 **Audit** – Code, models, metrics, and team processes
-- 🚧 **Root Cause Analysis** – Identify blockers
-- 🗺️ **Solution Blueprint** – Roadmap and Go/No-Go decision
+- 🧪 **Audit** – Review code, models, metrics, and workflows
+- 🚧 **Root Cause Analysis** – Pinpoint issues and risks
+- 🗺️ **Solution Blueprint** – Provide a roadmap and Go/No-Go decision
 {% endcapture %}
 
 {% capture architect %}
 - Architecture and design reviews
-- Core algorithm/model coaching
+- Core algorithm and model coaching
 - Hands-on prototyping support
 - Metrics design and interpretation
-- Monthly leadership alignment
+- Monthly alignment with leadership
 {% endcapture %}
 
 ### ⚡ 1. AI Innovation Sprint
-{% include collapsible.html title="<strong>4-7 weeks</strong> | From fuzzy idea to working prototype — fast." content=sprint %}
+{% include collapsible.html title="<strong>4-7 weeks</strong> to go from early-stage idea to a working prototype — fast, but thoughtful." content=sprint %}
 
 ### 🔍 2. Technical Audit & Solution Blueprint
-{% include collapsible.html title="<strong>2–4 weeks</strong> | Unblock your AI project with a clear path forward." content=audit %}
+{% include collapsible.html title="<strong>2–4 weeks</strong> to uncover blockers and deliver a clear, actionable path forward." content=audit %}
 
 ### 🧑‍💼 3. Fractional AI Architect
-{% include collapsible.html title="<strong>Ongoing</strong> | Strategic and technical leadership without full-time hiring." content=architect %}
+{% include collapsible.html title="<strong>Ongoing</strong> support to guide strategy, design, and critical technical decisions — without a full-time hire." content=architect %}
 
 
 

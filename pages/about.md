@@ -4,11 +4,8 @@ title: About
 permalink: /about
 ---
 
-## 👤 **About**
-
-I’m an AI scientist and consultant with over 8 years of experience working on applied machine learning problems — mostly within research settings.
-
-I recently started offering consulting services after several years in R&D roles, where I focused on designing and exploring ambitious AI systems. My work has always been positioned **upstream**: identifying the right ideas, testing feasibility, and designing robust technical foundations.
+I'm an AI scientist with 8+ years of experience in applied machine learning, mostly in research roles. 
+I now work as a consultant, helping teams design and prototype early-stage AI systems — with a focus on upstream thinking: defining the right ideas, testing feasibility, and building with technical clarity.
 
 This upstream mindset also drives my [independent research]() into micro-scale environmental accounting — a systems-level challenge that sharpens my ability to clarify ambiguity and design from first principles.
 
@@ -32,16 +29,17 @@ This upstream mindset also drives my [independent research]() into micro-scale e
 
 ### 🧪 Background
 
-- **PhD in Machine Learning** — focused on deep learning for EEG signals, with pioneering work showing how neural networks could improve signal analysis
-- **5 years at Naver Labs Europe** — working on NLP, search, optimization, and reinforcement learning across internal research projects
+- **PhD in Machine Learning** - focused on deep learning for EEG signals, with foundational work demonstrating how neural networks can improve signal analysis
+- **5 years at Naver Labs Europe** — worked across NLP, search, optimization, and reinforcement learning in applied research settings
 
 ### 🧠 How I Work
 
-I’m not a production engineer or MLOps expert. Instead, I focus on what I do best:
+My most consistent contribution has been strategic foresight: spotting the crucial idea that unblocks a project or architecting a system with the clarity to evolve. I thrive on upstream thinking, which is why I focus on early-stage AI.
 - Exploring **non-obvious ideas**
-- Designing **smart system architectures**
-- Prototyping the **critical pieces** that prove what's possible
-- Helping teams **think clearly and move fast** in early development
+- Designing **lean, high-leverage architectures**
+- Prototyping **core components** to prove what’s possible
+- Supporting **clear thinking and technical growth** within the team
+
 
 ### 🎓 Education
 

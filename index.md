@@ -4,23 +4,33 @@ title: Early-Stage AI Design for Product Teams
 permalink: /
 ---
 
-## 🧰 What I Do
+## What I Do
 
-With [8+ years of hands-on experience](/about/) in applied AI research and system design, I now help product teams bring clarity and structure to the early stages of AI development.
-My focus is on high-leverage contributions:
+I focus on de-risking the early phase of AI development — when ideas are still forming and the technical path isn’t yet clear.
+With [8+ years in applied AI research](/about/), I help teams move from early-stage exploration to focused, testable prototypes.
 
-✅ Key Areas of Contribution
 
-🔷 LLM strategy & custom AI features
+## Who I Help
 
-🔷 Search and recommendation systems
+I work with teams who have ambition but need clarity and expertise to move forward confidently.
 
-🔷 Cross-domain innovation (RL, biosignals, optimization)
+- **Product teams** exploring how AI fits into their roadmap
+- **Startups** building their first AI systems
+- **Technical leads** figuring out feasibility, design, or where things are stuck
 
-## 👥 Who I Help
+## How I Work
 
-🚀 **Product Teams** Exploring AI-powered features
+You bring the domain knowledge, I bring the strategic AI expertise. In close partnership, we de-risk early development. My role is to:
 
-🧪 **Startups** Building first-generation AI systems
+- **Lead**  technical exploration and feasibility assessment.
+- **Architect** the core system design and technical strategy.
+- **Hands-on Prototyping:** I write code for key components and guide your team to prove what's possible.
 
-🧠 **Technical Leaders** Needing expert input on feasibility, architecture, or innovation
+This collaboration builds the clarity and technical confidence your team needs to move forward.
+
+## Areas of expertise
+
+I focus on areas where I’ve built the most experience:
+- 🧠 LLM strategy and custom AI feature design
+- 🔎 Search and recommendation systems
+- 🧬 Cross-domain problems (RL, biosignals, optimization)
